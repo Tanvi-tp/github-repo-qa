@@ -1,0 +1,80 @@
+[
+  {
+    "question": "Where is the GPT model class defined?",
+    "expected": [
+      "model.py"
+    ]
+  },
+  {
+    "question": "How is causal self-attention implemented?",
+    "expected": [
+      "model.py"
+    ]
+  },
+  {
+    "question": "How are pretrained GPT-2 weights loaded into the model?",
+    "expected": [
+      "model.py"
+    ]
+  },
+  {
+    "question": "How is the AdamW optimizer configured with weight decay?",
+    "expected": [
+      "model.py",
+      "train.py"
+    ]
+  },
+  {
+    "question": "How is the learning rate schedule with warmup and cosine decay done?",
+    "expected": [
+      "train.py"
+    ]
+  },
+  {
+    "question": "How does the training script support multi-GPU training?",
+    "expected": [
+      "train.py",
+      "README.md"
+    ]
+  },
+  {
+    "question": "How do I generate text samples from a trained model?",
+    "expected": [
+      "sample.py",
+      "README.md"
+    ]
+  },
+  {
+    "question": "How are command-line config overrides handled?",
+    "expected": [
+      "configurator.py"
+    ]
+  },
+  {
+    "question": "How do I measure the training speed of the model?",
+    "expected": [
+      "bench.py"
+    ]
+  },
+  {
+    "question": "How do I train a character-level model on Shakespeare?",
+    "expected": [
+      "README.md",
+      "config/train_shakespeare_char.py",
+      "data/shakespeare_char/prepare.py"
+    ]
+  },
+  {
+    "question": "How do I prepare the OpenWebText dataset?",
+    "expected": [
+      "data/openwebtext/prepare.py",
+      "data/openwebtext/readme.md"
+    ]
+  },
+  {
+    "question": "Which config evaluates the pretrained GPT-2 XL model?",
+    "expected": [
+      "config/eval_gpt2_xl.py"
+    ]
+  }
+]

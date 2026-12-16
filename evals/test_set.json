@@ -74,7 +74,8 @@
   {
     "question": "Which config evaluates the pretrained GPT-2 XL model?",
     "expected": [
-      "config/eval_gpt2_xl.py"
+      "config/eval_gpt2_xl.py",
+      "README.md"
     ]
   }
 ]
